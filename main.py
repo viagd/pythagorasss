@@ -15,10 +15,10 @@ st.title("מחשבון פיתגורס")
 which_side = st.text_input("כמה צלעות ניצבות נתונות (1/2)")      
 
 if which_side == "2":
-    side1 = st.text_input(" האורך של הצלע הראשונה (ס'מ)")
+    side1 = st.number_input(" האורך של הצלע הראשונה (ס'מ)")
     side1 = float(side1)
     side1 = int_or_float(side1)
-    side2 = st.text_input(" האורך של הצלע השנייה (ס'מ) ")
+    side2 = st.number_input(" האורך של הצלע השנייה (ס'מ) ")
     side2 = float(side2)
     side2 = int_or_float(side2)
     squard1 = side1 * side1
@@ -44,10 +44,10 @@ if which_side == "2":
     
     
 if which_side == "1":
-     side1 = st.text_input("האורך של היתר (ס'מ) ")
+     side1 = st.number_input("האורך של היתר (ס'מ) ")
      side1 = float(side1)
      side1 = int_or_float(side1)
-     side2 = st.text_input("האורך של הניצב (ס'מ) ")
+     side2 = st.number_input("האורך של הניצב (ס'מ) ")
      side2 = float(side2)
      side2 = int_or_float(side2)
      squard1 = side1 * side1
